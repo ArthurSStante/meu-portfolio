@@ -1,0 +1,56 @@
+import { Mail, Phone } from "lucide-react";
+import { FaGithub, FaLinkedin } from "react-icons/fa";
+
+export default function Contato() {
+  return (
+    <main className="min-h-screen px-6 py-16">
+      <div className="max-w-2xl mx-auto text-center">
+        <h1 className="text-3xl font-bold mb-4">Vamos conversar?</h1>
+        <p className="text-gray-600 mb-10">
+          Estou aberto a oportunidades e sempre disponível para trocar uma ideia
+          sobre tecnologia. Escolha o canal que preferir:
+        </p>
+
+        <div className="grid sm:grid-cols-2 gap-4">
+          <a
+            href="mailto:seu@email.com"
+            className="flex items-center gap-3 border border-gray-200 rounded-lg p-4 hover:shadow-md transition-shadow"
+          >
+            <Mail size={20} className="text-blue-600" />
+            <span>seu@email.com</span>
+          </a>
+
+          <a
+            href="https://wa.me/55SEUNUMERO"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="flex items-center gap-3 border border-gray-200 rounded-lg p-4 hover:shadow-md transition-shadow"
+          >
+            <Phone size={20} className="text-green-600" />
+            <span>WhatsApp</span>
+          </a>
+
+          <a
+            href="https://linkedin.com/in/SEU_LINKEDIN"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="flex items-center gap-3 border border-gray-200 rounded-lg p-4 hover:shadow-md transition-shadow"
+          >
+            <FaLinkedin size={20} className="text-blue-700" />
+            <span>LinkedIn</span>
+          </a>
+
+          <a
+            href="https://github.com/SEU_GITHUB"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="flex items-center gap-3 border border-gray-200 rounded-lg p-4 hover:shadow-md transition-shadow"
+          >
+            <FaGithub size={20} className="text-gray-900" />
+            <span>GitHub</span>
+          </a>
+        </div>
+      </div>
+    </main>
+  );
+}
