@@ -8,5 +8,6 @@ export const projects = [
     repoFront: "https://github.com/SEU_GITHUB/mini-rede-social-front",
     repoApi: "https://github.com/SEU_GITHUB/mini-rede-social-api",
     demo: "https://mini-rede-social-front.vercel.app",
+    image: "/projeto-rede-social.png",
   },
 ];

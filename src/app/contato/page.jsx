@@ -11,10 +11,10 @@ export default function Contato() {
   return (
     <main className="min-h-screen px-6 py-16">
       <div className="max-w-2xl mx-auto text-center">
-        <h1 className="text-3xl font-bold font-heading mb-4 text-gray-900 dark:text-white">
+        <h1 className="text-3xl font-bold font-heading mb-4 text-zinc-900 dark:text-white">
           Vamos conversar?
         </h1>
-        <p className="text-gray-600 dark:text-gray-400 mb-10">
+        <p className="text-zinc-600 dark:text-zinc-400 mb-10">
           Estou aberto a oportunidades e sempre disponível para trocar uma ideia
           sobre tecnologia. Escolha o canal que preferir:
         </p>
@@ -22,7 +22,7 @@ export default function Contato() {
         <div className="grid sm:grid-cols-2 gap-4">
           <a
             href="mailto:seu@email.com"
-            className="flex items-center gap-3 border border-gray-200 dark:border-gray-700 rounded-lg p-4 hover:shadow-md transition-shadow dark:text-white"
+            className="flex items-center gap-3 border border-zinc-200 dark:border-zinc-700 rounded-lg p-4 hover:shadow-md transition-shadow dark:text-white"
           >
             <Mail size={20} className="text-blue-600 dark:text-blue-400" />
             <span>seu@email.com</span>
@@ -32,7 +32,7 @@ export default function Contato() {
             href="https://wa.me/55SEUNUMERO"
             target="_blank"
             rel="noopener noreferrer"
-            className="flex items-center gap-3 border border-gray-200 dark:border-gray-700 rounded-lg p-4 hover:shadow-md transition-shadow dark:text-white"
+            className="flex items-center gap-3 border border-zinc-200 dark:border-zinc-700 rounded-lg p-4 hover:shadow-md transition-shadow dark:text-white"
           >
             <Phone size={20} className="text-green-600 dark:text-green-400" />
             <span>WhatsApp</span>
@@ -42,7 +42,7 @@ export default function Contato() {
             href="https://linkedin.com/in/SEU_LINKEDIN"
             target="_blank"
             rel="noopener noreferrer"
-            className="flex items-center gap-3 border border-gray-200 dark:border-gray-700 rounded-lg p-4 hover:shadow-md transition-shadow dark:text-white"
+            className="flex items-center gap-3 border border-zinc-200 dark:border-zinc-700 rounded-lg p-4 hover:shadow-md transition-shadow dark:text-white"
           >
             <FaLinkedin
               size={20}
@@ -55,9 +55,9 @@ export default function Contato() {
             href="https://github.com/SEU_GITHUB"
             target="_blank"
             rel="noopener noreferrer"
-            className="flex items-center gap-3 border border-gray-200 dark:border-gray-700 rounded-lg p-4 hover:shadow-md transition-shadow dark:text-white"
+            className="flex items-center gap-3 border border-zinc-200 dark:border-zinc-700 rounded-lg p-4 hover:shadow-md transition-shadow dark:text-white"
           >
-            <FaGithub size={20} className="text-gray-900 dark:text-gray-300" />
+            <FaGithub size={20} className="text-zinc-900 dark:text-zinc-300" />
             <span>GitHub</span>
           </a>
         </div>

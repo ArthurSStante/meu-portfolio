@@ -20,7 +20,7 @@ const Header = () => {
   const closeMenu = () => setIsMenuOpen(false);
 
   return (
-    <header className="sticky top-0 z-50 backdrop-blur-md bg-white/70 dark:bg-gray-900/70 border-b border-gray-200 dark:border-gray-800">
+    <header className="sticky top-0 z-50 backdrop-blur-md bg-white/70 dark:bg-zinc-900/70 border-b border-zinc-200 dark:border-zinc-800">
       <nav className="max-w-5xl mx-auto grid grid-cols-2 md:grid-cols-3 items-center p-4">
         {/* Nome - esquerda */}
         <Link
@@ -32,7 +32,7 @@ const Header = () => {
             <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-blue-400 opacity-75"></span>
             <span className="relative inline-flex rounded-full h-2.5 w-2.5 bg-blue-600"></span>
           </span>
-          <span className="font-heading font-bold text-lg text-gray-900 dark:text-white">
+          <span className="font-heading font-bold text-lg text-zinc-900 dark:text-white">
             Arthur Stante
           </span>
         </Link>
@@ -46,7 +46,7 @@ const Header = () => {
               className={`relative transition-colors group ${
                 pathname === link.href
                   ? "text-blue-600 dark:text-blue-400 font-medium"
-                  : "text-gray-600 dark:text-gray-300 hover:text-blue-600 dark:hover:text-blue-400"
+                  : "text-zinc-600 dark:text-zinc-300 hover:text-blue-600 dark:hover:text-blue-400"
               }`}
             >
               {link.label}
@@ -76,7 +76,7 @@ const Header = () => {
           <ThemeToggle />
           <button
             onClick={() => setIsMenuOpen((prev) => !prev)}
-            className="p-2 text-gray-700 dark:text-gray-300"
+            className="p-2 text-zinc-700 dark:text-zinc-300"
             aria-label="Abrir menu"
           >
             {isMenuOpen ? <X size={22} /> : <Menu size={22} />}
@@ -90,7 +90,7 @@ const Header = () => {
           isMenuOpen ? "max-h-80 opacity-100" : "max-h-0 opacity-0"
         }`}
       >
-        <div className="border-t border-gray-200 dark:border-gray-800 px-4 py-4 flex flex-col gap-4 text-sm bg-white/95 dark:bg-gray-900/95">
+        <div className="border-t border-zinc-200 dark:border-zinc-800 px-4 py-4 flex flex-col gap-4 text-sm bg-white/95 dark:bg-zinc-900/95">
           {navLinks.map((link) => (
             <Link
               key={link.href}
@@ -99,7 +99,7 @@ const Header = () => {
               className={
                 pathname === link.href
                   ? "text-blue-600 dark:text-blue-400 font-medium"
-                  : "text-gray-600 dark:text-gray-300"
+                  : "text-zinc-600 dark:text-zinc-300"
               }
             >
               {link.label}

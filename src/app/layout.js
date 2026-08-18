@@ -2,6 +2,7 @@ import { Manrope, Space_Grotesk } from "next/font/google";
 import Header from "@/components/Header";
 import { ThemeProvider } from "@/context/ThemeContext";
 import "./globals.css";
+import Footer from "@/components/Footer";
 
 const manrope = Manrope({
   subsets: ["latin"],
@@ -11,7 +12,7 @@ const manrope = Manrope({
 const spaceGrotesk = Space_Grotesk({
   subsets: ["latin"],
   weight: ["500", "600", "700"],
-  variable: "--font-spaceGrotesk", 
+  variable: "--font-spaceGrotesk",
 });
 
 export const metadata = {
@@ -38,6 +39,7 @@ export default function RootLayout({ children }) {
         <ThemeProvider>
           <Header />
           {children}
+          <Footer />
         </ThemeProvider>
       </body>
     </html>

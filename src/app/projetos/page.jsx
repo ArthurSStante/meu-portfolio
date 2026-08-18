@@ -11,10 +11,10 @@ export default function Projetos() {
   return (
     <main className="min-h-screen px-6 py-16">
       <div className="max-w-4xl mx-auto">
-        <h1 className="text-3xl font-bold font-heading mb-2 text-gray-900 dark:text-white">
+        <h1 className="text-3xl font-bold font-heading mb-2 text-zinc-900 dark:text-white">
           Projetos
         </h1>
-        <p className="text-gray-600 dark:text-gray-400 mb-10">
+        <p className="text-zinc-600 dark:text-zinc-400 mb-10">
           Alguns dos projetos que venho desenvolvendo para praticar e aprofundar
           meus conhecimentos.
         </p>
