@@ -3,7 +3,7 @@ import { FaGithub } from "react-icons/fa";
 
 const ProjectCard = ({ project }) => {
   return (
-    <div className="border border-zinc-200 dark:border-zinc-700 rounded-lg p-6 hover:shadow-md transition-shadow">
+    <div className="border border-zinc-200 dark:border-zinc-800 rounded-lg p-6 hover:border-cyan-500 dark:hover:border-cyan-400 hover:shadow-md transition-all">
       <h3 className="text-xl font-semibold font-heading mb-2 text-zinc-900 dark:text-white">
         {project.title}
       </h3>
@@ -27,7 +27,7 @@ const ProjectCard = ({ project }) => {
           href={project.repoFront}
           target="_blank"
           rel="noopener noreferrer"
-          className="flex items-center gap-1 text-zinc-600 dark:text-zinc-400 hover:text-blue-600 dark:hover:text-blue-400"
+          className="flex items-center gap-1 text-zinc-600 dark:text-zinc-400 hover:text-cyan-600 dark:hover:text-cyan-400 transition-colors"
         >
           <FaGithub size={16} /> Front-end
         </a>
@@ -37,7 +37,7 @@ const ProjectCard = ({ project }) => {
             href={project.repoApi}
             target="_blank"
             rel="noopener noreferrer"
-            className="flex items-center gap-1 text-zinc-600 dark:text-zinc-400 hover:text-blue-600 dark:hover:text-blue-400"
+            className="flex items-center gap-1 text-zinc-600 dark:text-zinc-400 hover:text-cyan-600 dark:hover:text-cyan-400 transition-colors"
           >
             <FaGithub size={16} /> API
           </a>
@@ -48,7 +48,7 @@ const ProjectCard = ({ project }) => {
             href={project.demo}
             target="_blank"
             rel="noopener noreferrer"
-            className="flex items-center gap-1 text-blue-600 dark:text-blue-400 hover:underline ml-auto"
+            className="flex items-center gap-1 text-cyan-600 dark:text-cyan-400 hover:underline ml-auto"
           >
             <ExternalLink size={16} /> Ver projeto
           </a>
