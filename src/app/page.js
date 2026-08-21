@@ -57,11 +57,12 @@ export default function Home() {
               </span>
             </h1>
             <p className="text-xl text-zinc-600 dark:text-zinc-300 mb-6">
-              Desenvolvedor Front-end
+              Desenvolvedor Front-end em formação
             </p>
             <p className="text-zinc-500 dark:text-zinc-400 mb-8">
-              Construo interfaces web modernas e funcionais, com foco em
-              experiência do usuário e boas práticas de desenvolvimento.
+              Técnico de TI em transição para desenvolvimento front-end, unindo
+              experiência prática com tecnologia à paixão por construir
+              interfaces web modernas e funcionais.
             </p>
 
             <div className="flex items-center justify-center md:justify-start gap-4 mb-8">
