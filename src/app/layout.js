@@ -23,7 +23,7 @@ export const metadata = {
   openGraph: {
     title: "Arthur Saltori Stante | Desenvolvedor Front-end",
     description: "Portfólio de Arthur Saltori Stante, desenvolvedor front-end.",
-    url: "https://SEU_DOMINIO_AQUI.vercel.app",
+    url: "https://meu-portfolio-eta-ten.vercel.app/",
     siteName: "Arthur Saltori Stante - Portfólio",
     locale: "pt_BR",
     type: "website",
