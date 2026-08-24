@@ -90,7 +90,7 @@ export default function Home() {
                 <FaGithub size={22} />
               </a>
               <a
-                href="https://linkedin.com/in/SEU_LINKEDIN"
+                href="https://www.linkedin.com/in/arthur-saltori-stante-b9b979289/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="hover:text-zinc-900 dark:hover:text-white transition-colors"
@@ -98,7 +98,7 @@ export default function Home() {
                 <FaLinkedin size={22} />
               </a>
               <a
-                href="mailto:seu@email.com"
+                href="mailto:arthursaltori@gmail.com"
                 className="hover:text-zinc-900 dark:hover:text-white transition-colors"
               >
                 <Mail size={22} />

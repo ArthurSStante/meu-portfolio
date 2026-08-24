@@ -27,7 +27,7 @@ const Footer = () => {
             <FaGithub size={20} />
           </a>
           <a
-            href="https://linkedin.com/in/SEU_LINKEDIN"
+            href="https://www.linkedin.com/in/arthur-saltori-stante-b9b979289/"
             target="_blank"
             rel="noopener noreferrer"
             className="hover:text-cyan-600 dark:hover:text-cyan-400 transition-colors"
@@ -35,7 +35,7 @@ const Footer = () => {
             <FaLinkedin size={20} />
           </a>
           <a
-            href="mailto:seu@email.com"
+            href="mailto:arthursaltori@gmail.com"
             className="hover:text-cyan-600 dark:hover:text-cyan-400 transition-colors"
           >
             <Mail size={20} />
