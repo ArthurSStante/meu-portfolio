@@ -2,7 +2,7 @@
 
 Site pessoal desenvolvido para apresentar minha trajetória, projetos e forma de contato, como parte da minha transição de carreira para desenvolvimento front-end.
 
-🔗 **Site em produção:** [LINK_DA_VERCEL](LINK_DA_VERCEL)
+🔗 **Site em produção:** [https://meu-portfolio-eta-ten.vercel.app/](https://meu-portfolio-eta-ten.vercel.app/)
 
 ## 🛠️ Tecnologias
 
