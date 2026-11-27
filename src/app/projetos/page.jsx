@@ -27,7 +27,7 @@ export default function Projetos() {
 
         <div className="grid gap-6 sm:grid-cols-2">
           {projects.map((project) => (
-            <RevealOnScroll key={project.id}>
+            <RevealOnScroll key={project.id} className="h-full">
               <ProjectCard project={project} />
             </RevealOnScroll>
           ))}
